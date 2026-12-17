@@ -9,4 +9,4 @@ sistemas informáticos.
 
 | Actividad                 | Estado        |
 | ------------------------- | ------------- |
-| [A22](actividades/ut2/a22.md) | En progreso   |
+| [A22](actividades/ut2/a22.md) | Finalizado   |
